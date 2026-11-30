@@ -1,0 +1,15 @@
+X:\Anton\Documents\GitHub\inlammningarray\Ovning5_6\Ovning5_6\bin\Debug\net10.0\Ovning5_6.exe
+X:\Anton\Documents\GitHub\inlammningarray\Ovning5_6\Ovning5_6\bin\Debug\net10.0\Ovning5_6.deps.json
+X:\Anton\Documents\GitHub\inlammningarray\Ovning5_6\Ovning5_6\bin\Debug\net10.0\Ovning5_6.runtimeconfig.json
+X:\Anton\Documents\GitHub\inlammningarray\Ovning5_6\Ovning5_6\bin\Debug\net10.0\Ovning5_6.dll
+X:\Anton\Documents\GitHub\inlammningarray\Ovning5_6\Ovning5_6\bin\Debug\net10.0\Ovning5_6.pdb
+X:\Anton\Documents\GitHub\inlammningarray\Ovning5_6\Ovning5_6\obj\Debug\net10.0\Ovning5_6.GeneratedMSBuildEditorConfig.editorconfig
+X:\Anton\Documents\GitHub\inlammningarray\Ovning5_6\Ovning5_6\obj\Debug\net10.0\Ovning5_6.AssemblyInfoInputs.cache
+X:\Anton\Documents\GitHub\inlammningarray\Ovning5_6\Ovning5_6\obj\Debug\net10.0\Ovning5_6.AssemblyInfo.cs
+X:\Anton\Documents\GitHub\inlammningarray\Ovning5_6\Ovning5_6\obj\Debug\net10.0\Ovning5_6.csproj.CoreCompileInputs.cache
+X:\Anton\Documents\GitHub\inlammningarray\Ovning5_6\Ovning5_6\obj\Debug\net10.0\Ovning5_6.sourcelink.json
+X:\Anton\Documents\GitHub\inlammningarray\Ovning5_6\Ovning5_6\obj\Debug\net10.0\Ovning5_6.dll
+X:\Anton\Documents\GitHub\inlammningarray\Ovning5_6\Ovning5_6\obj\Debug\net10.0\refint\Ovning5_6.dll
+X:\Anton\Documents\GitHub\inlammningarray\Ovning5_6\Ovning5_6\obj\Debug\net10.0\Ovning5_6.pdb
+X:\Anton\Documents\GitHub\inlammningarray\Ovning5_6\Ovning5_6\obj\Debug\net10.0\Ovning5_6.genruntimeconfig.cache
+X:\Anton\Documents\GitHub\inlammningarray\Ovning5_6\Ovning5_6\obj\Debug\net10.0\ref\Ovning5_6.dll

@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Ovning5_1")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+627fdec60c02216d6ac8178afbf266a1ca2b3111")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c905bbaf9c856ff7dae5552aed95858ddc82bb5e")]
 [assembly: System.Reflection.AssemblyProductAttribute("Ovning5_1")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Ovning5_1")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
